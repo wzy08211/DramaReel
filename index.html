@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Notice</title>
+    <style>
+        body { font-family: -apple-system, "Roboto", sans-serif; background: #0d0d0d; color: #eaeaea; margin: 16px; line-height: 1.55; font-size: 15px; }
+        h1 { font-size: 20px; margin-bottom: 4px; }
+        h2 { font-size: 16px; margin-top: 22px; color: #d8b4ff; }
+        p, li { color: #cfcfcf; }
+        a { color: #9dbeff; }
+        .meta { color: #7a7a7a; font-size: 12px; margin-bottom: 20px; }
+        .lede { color: #bdbdbd; }
+        table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 13px; }
+        th, td { border: 1px solid #333; padding: 8px; text-align: left; vertical-align: top; }
+        th { background: #1a1a1a; color: #eaeaea; }
+        .now { color: #b8e6b8; }
+        .later { color: #8a8a8a; }
+    </style>
+</head>
+<body>
+    <h1>Privacy Notice — DramaReel</h1>
+    <p class="meta">Version 1.0 · 3 December 2026</p>
+
+    <p class="lede">DramaReel (package <code>com.xj.DramaReel</code>) is published by <b>Xunju Technology Co., Ltd.</b>
+       (迅矩科技有限公司). This notice explains, in plain terms, what the app does with information about you and the
+       choices you have. It covers the app only; any website you open from the app has its own notice.</p>
+
+    <h2>The short version</h2>
+    <ul>
+        <li>You do not need an account. Everything is tied to a random install ID generated on your device.</li>
+        <li>This release carries no advertising, and we do not read the advertising ID.</li>
+        <li>We handle only what is needed to stream episodes, remember where you stopped, and run in-app rewards.</li>
+        <li>Clearing the app's data or uninstalling removes your local history. Write to us for anything else.</li>
+    </ul>
+
+    <h2>What we handle, and when</h2>
+    <p><b>Getting the app ready.</b> On first launch the app creates a random install ID and stores it locally. We also see your
+       device model, operating-system and app version, your language setting, connection type, the IP address our servers see,
+       and the rough region that IP implies.</p>
+    <p><b>Watching.</b> We record which drama you opened, how far you got, which episode you are on, and which episodes you have
+       unlocked. This is what lets you resume where you left off and keeps unlocked episodes consistent across sessions.</p>
+    <p><b>Rewards.</b> Daily check-ins, tasks and boosters produce records of what you completed and what balance you hold.
+       These records are what the balance is calculated from.</p>
+    <p><b>Buying, if you buy.</b> Purchases go through Google Play. We receive the product identifier, the purchase token, the
+       order and acknowledgement state, subscription status, and the price and currency Play reports. Card details never reach us.</p>
+    <p><b>Crash information.</b> If the build you are using has diagnostics switched on, a crash produces a technical report
+       (stack trace, app state at the time) that helps us find the fault.</p>
+    <p><b>Notifications.</b> <span class="later">Not active in this release.</span> If a later release enables push messages, we
+       would store a delivery token and the message payload used to open the right episode.</p>
+    <p><b>Advertising.</b> <span class="later">Not active in this release.</span> If a later release enables ads, we would read
+       the device advertising ID and record impressions, clicks and paid events. Advertising would not start before you are
+       shown a consent prompt where the law requires one.</p>
+
+    <h2>Who else is involved</h2>
+    <p>The app contains the components below. Each one handles data under its own notice.</p>
+    <table>
+        <tr><th>Component</th><th>What it does for us</th><th>In this release</th></tr>
+        <tr>
+            <td>Tencent Cloud player SDK</td>
+            <td>Decodes and plays the episode streams, checks the playback licence, reports playback faults</td>
+            <td class="now">In use</td>
+        </tr>
+        <tr>
+            <td>HuntShorts content SDK</td>
+            <td>Issues the Tencent playback licence. It receives the device basics listed above plus the install ID; it does not
+                supply the catalogue or the episodes — those come from our servers.</td>
+            <td class="now">In use</td>
+        </tr>
+        <tr>
+            <td>Google Play Billing</td>
+            <td>Processes purchases and tells us whether an entitlement is valid</td>
+            <td class="now">In use</td>
+        </tr>
+        <tr>
+            <td>Google Play Install Referrer</td>
+            <td>Tells us which campaign or channel an install came from</td>
+            <td class="now">In use</td>
+        </tr>
+        <tr>
+            <td>Firebase Analytics · Remote Config · Crashlytics · Cloud Messaging</td>
+            <td>Usage measurement, remote feature settings, crash reports, push delivery</td>
+            <td class="later">Later release</td>
+        </tr>
+        <tr>
+            <td>Adjust · Tenjin</td>
+            <td>Install attribution, campaign measurement, deferred deep links</td>
+            <td class="later">Later release</td>
+        </tr>
+        <tr>
+            <td>TopOn · Unity LevelPlay</td>
+            <td>Ad mediation and bidding</td>
+            <td class="later">Later release</td>
+        </tr>
+        <tr>
+            <td>AdMob · Pangle · Liftoff/Vungle · InMobi · Meta Audience Network · Chartboost · BIGO Ads</td>
+            <td>Ad networks reached through mediation</td>
+            <td class="later">Later release</td>
+        </tr>
+        <tr>
+            <td>Google UMP · Meta SDK</td>
+            <td>Advertising consent collection; Meta install-referrer decryption</td>
+            <td class="later">Later release</td>
+        </tr>
+    </table>
+    <p>Only the rows marked <b>In use</b> are initialised in the build you have. The others are listed so that this notice
+       stays accurate when they are switched on; at that point we will update this page and tell you inside the app.</p>
+
+    <h2>Why we do it</h2>
+    <p>To stream and remember your viewing; to run rewards and keep balances consistent; to validate purchases; to keep the
+       service working and to find faults; to measure overall usage in aggregate so we can improve the app; and to meet legal
+       obligations. Where advertising is enabled, also to show, cap and measure ads — never before consent where consent is
+       required.</p>
+
+    <h2>Who we share with</h2>
+    <p>We do not sell personal information. We pass data to the components above for the purposes listed; to our own servers,
+       which serve the catalogue, progress and rewards; to authorities where the law requires it; and to a buyer if the business
+       is sold, in which case you will be told. We do not hand your data to anyone else without your instruction.</p>
+
+    <h2>How long we keep it</h2>
+    <p>Server-side records of usage are kept for up to two years; aggregated statistics that no longer identify anyone may be kept
+       longer. On your device, settings, history, favourites and cached episodes stay until you clear the app or uninstall it.
+       Queued analytics events are removed once delivered. Purchase records are kept as long as accounting and tax rules require.</p>
+
+    <h2>Your controls and rights</h2>
+    <p>Clearing the app's data or reinstalling gives you a new install ID and removes local history. Where a later release adds
+       push or ads, the settings screen and the system settings will let you turn them off or reset the advertising ID.
+       Depending on your country you may also ask us to show, correct, delete or hand over the data linked to your install ID, or
+       to restrict how we use it; where processing relies on consent you may withdraw it. We answer within the period the law
+       allows. Because there is no login, tell us the install ID shown in the app's help screen so we can find your records.</p>
+
+    <h2>Younger users</h2>
+    <p>The app is not aimed at children under 13 (16 in parts of Europe) and we do not knowingly keep their data. If you believe a
+       child has used it, write to us and we will remove the records. If advertising is enabled later, requests will be marked as
+       not directed at children.</p>
+
+    <h2>Keeping it safe</h2>
+    <p>Traffic to our servers is TLS-only and every API call is signed; backups are disabled; release builds are shrunk and
+       obfuscated; the built-in viewer for this notice runs with scripting and file access disabled. No system is perfectly safe,
+       but these measures are what we rely on.</p>
+
+    <h2>Where your data may go</h2>
+    <p>Our servers and the components listed above may process data outside your country, including in the United States and
+       elsewhere. When the law requires it, we rely on standard contractual clauses or an adequacy decision for those transfers.</p>
+
+    <h2>If this notice changes</h2>
+    <p>We will post a new version here with a new date, and for material changes — switching on advertising or analytics for the
+       first time, for example — we will also say so inside the app. Continuing to use the app after the new date means you accept
+       the new version.</p>
+
+    <h2>Contact</h2>
+    <p>Xunju Technology Co., Ltd. (迅矩科技有限公司) is the controller of the data described here.
+       Write to <a href="mailto:xunju3464@gmail.com">xunju3464@gmail.com</a>.</p>
+</body>
+</html>
